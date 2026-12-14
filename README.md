@@ -146,3 +146,4 @@
 | [PML-DDT: Dual Dynamic Thresholds for Partial Multi-label Learning](https://ieeexplore.ieee.org/document/11710310)|TMM|2026|[Code](https://github.com/w-g-d/PML-DDT)|
 | [Rethinking Consistent Multi-Label Classification Under Inexact Supervision](https://arxiv.org/abs/2510.04091)|ICLR|2026|-|
 | [Label Confidence Recovery with High-order Label Correlation in Partial Multi-label Learning](https://ijcai.org/proceedings/2026/0472.pdf)|IJCAI|2026|-|
+| [Dual Subspace Representation and Second-Order Affinity Graph Collaboration for Partial Multi-Label Feature Selection](https://ieeexplore.ieee.org/abstract/document/11606463)|TMM|2026|-|
